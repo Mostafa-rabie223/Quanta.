@@ -1,0 +1,39 @@
+name: quanta
+description: "تطبيق Quanta لإدارة المخازن - Flutter + Supabase"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # الاتصال بقاعدة بيانات Supabase (PostgreSQL) والتخزين - مجاني بالكامل
+  supabase_flutter: ^2.5.6
+
+  # إدارة الحالة (State Management) - خفيف وسريع
+  provider: ^6.1.2
+
+  # قراءة الباركود عبر كاميرا الموبايل
+  mobile_scanner: ^5.2.3
+
+  # تنسيق التواريخ والأرقام
+  intl: ^0.19.0
+
+  # توليد معرفات فريدة عند الحاجة
+  uuid: ^4.4.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
